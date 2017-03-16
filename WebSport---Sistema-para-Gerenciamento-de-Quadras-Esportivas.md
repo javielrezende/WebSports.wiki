@@ -1,0 +1,36 @@
+# WebSport
+
+## Sistema para Gerenciamento de Quadras Esportivas
+
+
+Miguel Boanova | Róger Rezende | William Kolosque
+
+
+Requisitos Finais 
+[RF 01] Gerenciar Cliente
+[RF 02] Gerenciar Produtos
+[RF 03] Gerenciar Quadras
+[RF 04] Controlar Gastos
+[RF 05] Informar disponibilidade de Quadras
+[RF 06] Reservar Quadras
+[RF 07] Realizar locação de Quadras
+[RF 08] Disponibilizar Quadras
+[RF 09] Realizar compra de produtos
+[RF 10] Realizar venda de produtos
+[RF 11] Opção de desconto em venda
+[RF 12] Alterar quantidade de produtos no estoque
+[RF 13] Gerar Relatórios de Locação
+[RF 14] Gerar relatórios de vendas
+[RF 15] Gerar relatórios de lucratividade
+
+
+[RNF 01] Sistema Web
+[RNF 02] Apenas o Proprietário/Gerente pode gerar e visualizar relatórios 
+[RNF 03] Apenas o proprietário/Gerente pode liberar desconto em venda
+[RNF 03] Usuários cadastrados podem fazer a reserva de quadras
+[RNF 04] O sistema deve permitir a baixa automática do estoque em caso de venda
+[RNF 05] Informar produtos indisponíveis
+[RNF 06] Alertar quando o estoque estiver no mínimo
+[RNF 07] Realizar backup diário
+[RNF 08] Realizar log de todos os usuários
+[RNF 09] Utilizar leitor de código de barras
