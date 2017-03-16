@@ -17,7 +17,7 @@ Miguel Boanova | Róger Rezende | William Kolosque
 [RF 10] Realizar venda de produtos  
 [RF 11] Opção de desconto em venda  
 [RF 12] Alterar quantidade de produtos no estoque  
-[RF 13] Realizar fechamento do caixa
+[RF 13] Realizar fechamento do caixa  
 [RF 14] Gerar Relatórios de Locação  
 [RF 15] Gerar relatórios de vendas  
 [RF 16] Gerar relatórios de lucratividade  
