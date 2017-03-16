@@ -1,5 +1,3 @@
-# WebSport
-
 ## Sistema para Gerenciamento de Quadras Esportivas
 
 
