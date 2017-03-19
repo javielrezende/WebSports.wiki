@@ -35,3 +35,4 @@ Miguel Boanova | Róger Rezende | William Kolosque
 [RNF 10] Realizar log de todos os usuários  
 [RNF 11] Utilizar leitor de código de barras  
 
+![](https://www.google.com.br/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjA1_ep2ePSAhXCHZAKHa8DBqYQjRwIBw&url=http%3A%2F%2Fwww.revistabicicleta.com.br%2Fbicicleta_noticia.php%3Fgoogle_maps_inclui_rotas_de_ciclismo_para_novos_paises_da_europa%26id%3D13321&psig=AFQjCNGAYDR5uqqEXvgVldhE0CZHvh4gGQ&ust=1490051666781159)
