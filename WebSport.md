@@ -7,7 +7,7 @@ Miguel Boanova | Róger Rezende | William Kolosque
 ### Requisitos Finais  
 [RF 01] Gerenciar Cliente  
 [RF 02] Gerenciar Produtos  
-[RF 03] Gerenciar Quadras  
+[RF 03] Gerenciar Quadras    
 [RF 04] Controlar Gastos  
 [RF 05] Informar disponibilidade de Quadras  
 [RF 06] Reservar Quadras  
