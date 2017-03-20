@@ -35,3 +35,4 @@ Miguel Boanova | Róger Rezende | William Kolosque
 [RNF 10] Realizar log de todos os usuários  
 [RNF 11] Utilizar leitor de código de barras  
 
+![Diagrama de Casos de uso](https://www.dropbox.com/pri/get/Sem%20t%C3%ADtulo.png?_subject_uid=542089690&w=AAC0frObzd8U5zRnLm-ZZ0e8BeM0QE1kM--fpBrC6t9PgQ)
