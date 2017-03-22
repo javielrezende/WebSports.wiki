@@ -1,9 +1,3 @@
-## Sistema para Gerenciamento de Quadras Esportivas
-
-
-Miguel Boanova | Róger Rezende | William Kolosque
-
-
 ### Requisitos Finais  
 [RF 01] Gerenciar Cliente  
 [RF 02] Gerenciar Produtos  
