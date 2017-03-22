@@ -36,6 +36,3 @@ Miguel Boanova | Róger Rezende | William Kolosque
 [RNF 11] Utilizar leitor de código de barras  
 
 
-Diagrama de cassos de uso
-
-![](https://lh4.googleusercontent.com/83CN8GRflc2swMEffGJaqT6OHKKQiokqgNmqTYQvXUNwnoYkwgFsvHo9XV1dkep0-R1HuEF2S1VvCbs=w1366-h662)
