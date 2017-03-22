@@ -25,7 +25,7 @@ Miguel Boanova | Róger Rezende | William Kolosque
   
 [RNF 01] Sistema Web  
 [RNF 02] Apenas o Proprietário/Gerente pode gerar e visualizar relatórios   
-[RNF 03] Apenas o proprietário/Gerente pode liberar desconto em venda 
+[RNF 03] Apenas o proprietário/Gerente pode liberar desconto em venda  
 [RNF 04] Apenas o proprietário/Gerente pode realizar o fechamento do caixa   
 [RNF 05] Usuários cadastrados podem fazer a reserva de quadras  
 [RNF 06] O sistema deve permitir a baixa automática do estoque em caso de venda  
