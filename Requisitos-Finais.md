@@ -1,25 +1,25 @@
 ### Requisitos Finais  
-[RF 01] Gerenciar Cliente
-[RF 02] Gerenciar Funcionários  
+**[RF 01] Gerenciar Cliente**                                                                                  
+**[RF 02] Gerenciar Funcionários**  
 [RF 03] Gerenciar Produtos  
-[RF 04] Gerenciar Quadras   
+**[RF 04] Gerenciar Quadras**   
 [RF 05] Controlar Gastos  
-[RF 06] Informar disponibilidade de Quadras  
-[RF 07] Reservar Quadras  
-[RF 08] Realizar locação de Quadras
-[RF 09] Disponibilizar Quadras
+**[RF 06] Informar disponibilidade de Quadras**  
+**[RF 07] Reservar Quadras**  
+**[RF 08] Realizar locação de Quadras**                                                                           
+**[RF 09] Disponibilizar Quadras**                                                                                    
 [RF 10] Realizar compra de produtos  
 [RF 11] Realizar venda de produtos  
 [RF 12] Opção de desconto em venda  
 [RF 13] Alterar quantidade de produtos no estoque  
 [RF 14] Realizar fechamento do caixa  
-[RF 15] Gerar Relatórios de Locação  
+**[RF 15] Gerar Relatórios de Locação**  
 [RF 16] Gerar relatórios de vendas  
 [RF 17] Gerar relatórios de lucratividade  
-[RF 18] Gerar informações de locação  
+**[RF 18] Gerar informações de locação**  
   
 **[RNF 01] Sistema Web**  
-[RNF 02] Apenas o Proprietário/Gerente pode gerar e visualizar relatórios   
+**[RNF 02] Apenas o Proprietário/Gerente pode gerar e visualizar relatórios**   
 [RNF 03] Apenas o proprietário/Gerente pode liberar desconto em venda  
 [RNF 04] Apenas o proprietário/Gerente pode realizar o fechamento do caixa   
 [RNF 05] Usuários cadastrados podem fazer a reserva de quadras  
